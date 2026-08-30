@@ -15,9 +15,10 @@ After the timer runs out the game ends and the result of total clicks, fastest r
 - Typescript
 - [react-countdown](https://www.npmjs.com/package/react-countdown) timer
 
-## Map ##
-```bash
+## Project Structure ##
+
 ├── _test_
+│   ├── ActionButton.test.tsx
 │   ├── FinalScore.test.tsx
 │   ├── Footer.test.tsx
 │   ├── Game.test.tsx
@@ -25,13 +26,59 @@ After the timer runs out the game ends and the result of total clicks, fastest r
 │   ├── GameEnd.test.tsx
 │   ├── GamePlay.test.tsx
 │   ├── Header.test.tsx
-│   ├── ActionButton.test.tsx
 │   ├── HomeScreen.test.tsx
 │   ├── Rules.test.tsx
 │   ├── Tablo.test.tsx
 │   ├── Target.test.tsx
 │   └── Timer.test.tsx
-```
+├── app
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components
+│   ├── ActionButton
+│   ├── FinalScore
+│   ├── Footer
+│   ├── Game
+│   ├── GameArea
+│   ├── GameEnd
+│   ├── GamePlay
+│   ├── Header
+│   ├── HomeScreen
+│   ├── Rules
+│   ├── Tablo
+│   ├── Target
+│   └── Timer
+├── data
+│   ├── gameConfig.ts    
+│   └── rules.ts         
+├── public
+│   ├── screenshots
+│   │   ├── finalResult.png
+│   │   ├── HomePage.png
+│   │   ├── rules.png
+│   │   └── TestCasesPass.png
+│   ├── background.jpg
+│   ├── rob.png
+│   └── rob_favicon.png
+└── types
+    └── index.ts          
+
+## TDD Workflow ##
+
+This project was built test-first, one component at a time:
+
+1. Forked the repo and confirmed all test suites failed before any implementation existed.
+2. For each component, created a dedicated branch, implemented the minimum needed to pass
+   its test suite, then committed, pushed, and merged into `main` before moving to the next.
+
+## Test Coverage ##
+
+- **13 / 13 test suites passing**
+- **45 / 45 tests passing**
+
+
 Github repo link : https://github.com/SuneethaBandaru/FG-Assignment-Testing
 
 Vercel live link : https://fg-assignment-testing.vercel.app/
+
