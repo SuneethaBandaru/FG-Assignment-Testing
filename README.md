@@ -75,7 +75,7 @@ This project was built test-first, one component at a time:
 ## Test Coverage ##
 
 - **13 / 13 test suites passing**
-- **45 / 45 tests passing**
+- **45 / 45 tests passing** — 40 unit tests (12 component suites) + 5 integration tests(`Game.test.tsx`, testing the full app flow end-to-end)
 
 
 Github repo link : https://github.com/SuneethaBandaru/FG-Assignment-Testing
