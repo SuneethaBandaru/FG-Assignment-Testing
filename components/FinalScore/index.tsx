@@ -19,25 +19,28 @@ export default function FinalScore({ results }: FinalScoreProps) {
   return (
     <div
       data-testid="final-score"
-      className="corner-shape flex flex-col items-center gap-4 border border-panel-border bg-panel-bg p-4 text-text font-orbitron"
+      className="corner-shape flex flex-col items-center gap-3 border border-panel-border bg-panel-bg p-3 text-text font-orbitron sm:gap-4 sm:p-6"
     >
-      <h2 className="text-lg text-heading uppercase font-audiowide">Final Score</h2>
-      <div data-testid="stats-container" className="grid w-full grid-cols-3 gap-4 text-center">
+      <h2 className="text-base text-heading uppercase font-audiowide sm:text-lg">Final Score</h2>
+      <div
+        data-testid="stats-container"
+        className="grid w-full grid-cols-3 gap-2 text-center sm:gap-4"
+      >
         <div>
-          <p className="text-xs uppercase opacity-70">Clicks</p>
-          <p data-testid="clicks-count" className="text-xl font-bold">
+          <p className="text-[9px] uppercase opacity-70 sm:text-xs">Clicks</p>
+          <p data-testid="clicks-count" className="text-base font-bold sm:text-xl">
             {clicksCount}
           </p>
         </div>
         <div>
-          <p className="text-xs uppercase opacity-70">Fastest Reaction</p>
-          <p data-testid="fastest-reaction" className="text-xl font-bold">
+          <p className="text-[9px] uppercase opacity-70 sm:text-xs">Fastest Reaction</p>
+          <p data-testid="fastest-reaction" className="text-base font-bold sm:text-xl">
             {fastest !== null ? formatSeconds(fastest) : "0"}
           </p>
         </div>
         <div>
-          <p className="text-xs uppercase opacity-70">Average Reaction</p>
-          <p data-testid="average-reaction" className="text-xl font-bold">
+          <p className="text-[9px] uppercase opacity-70 sm:text-xs">Average Reaction</p>
+          <p data-testid="average-reaction" className="text-base font-bold sm:text-xl">
             {average !== null ? formatSeconds(average) : "0"}
           </p>
         </div>

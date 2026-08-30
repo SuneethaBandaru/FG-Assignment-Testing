@@ -44,7 +44,7 @@ export default function Game() {
   }
 
   return (
-    <main className="flex flex-1 flex-col items-center gap-4 px-4 pb-8">
+    <main className="flex flex-1 flex-col items-center gap-3 px-3 pb-6 sm:gap-4 sm:px-4 sm:pb-8">
       <Tablo
         startGame={startGame}
         gameFinish={gameFinish}

@@ -9,7 +9,7 @@ type GamePlayProps = {
 
 export default function GamePlay({ addResult, gameWidth, gameHeight }: GamePlayProps) {
   return (
-    <div data-testid="game-play" className="relative h-full w-full">
+    <div data-testid="game-play" className="absolute inset-0">
       <Target gameWidth={gameWidth} gameHeight={gameHeight} addResult={addResult} />
     </div>
   );

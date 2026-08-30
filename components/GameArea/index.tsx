@@ -29,6 +29,8 @@ export default function GameArea({
   const containerRef = useRef<HTMLDivElement>(null);
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
 
+  const isPlaying = startGame && !gameFinish;
+
   useEffect(() => {
     function updateDimensions() {
       if (containerRef.current) {
@@ -41,13 +43,15 @@ export default function GameArea({
     updateDimensions();
     window.addEventListener("resize", updateDimensions);
     return () => window.removeEventListener("resize", updateDimensions);
-  }, [startGame]);
+  }, [isPlaying]);
 
   return (
     <div
       data-testid="main-game-area"
       ref={containerRef}
-      className="corner-shape relative flex min-h-[320px] w-full max-w-3xl flex-1 items-center justify-center overflow-hidden border border-panel-border bg-panel-bg"
+      className={`corner-shape relative flex w-full max-w-3xl flex-1 items-center justify-center overflow-hidden border border-panel-border bg-panel-bg ${
+        isPlaying ? "min-h-[260px] sm:min-h-[420px] md:min-h-[520px]" : "min-h-[180px]"
+      }`}
     >
       {gameFinish ? (
         <GameEnd goHomeClick={goHomeClick} restartGameClick={restartGameClick} />

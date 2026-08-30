@@ -32,8 +32,8 @@ export default function Timer({ gameFinishFunction }: TimerProps) {
 
   return (
     <div data-testid="timer-container" className="flex items-baseline gap-2 text-text font-orbitron">
-      <span className="text-xs uppercase opacity-70">Time</span>
-      <span data-testid="timer" className="text-2xl font-bold">
+      <span className="text-xs uppercase opacity-70 sm:text-xs">Time</span>
+      <span data-testid="timer" className="text-xl font-bold sm:text-2xl">
         {secondsLeft}
       </span>
     </div>
