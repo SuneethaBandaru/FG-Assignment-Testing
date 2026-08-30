@@ -32,3 +32,6 @@ After the timer runs out the game ends and the result of total clicks, fastest r
 │   ├── Target.test.tsx
 │   └── Timer.test.tsx
 ```
+Github repo link : https://github.com/SuneethaBandaru/FG-Assignment-Testing
+
+Vercel live link : https://fg-assignment-testing.vercel.app/
